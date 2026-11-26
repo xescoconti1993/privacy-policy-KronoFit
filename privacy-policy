@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad / Privacy Policy - RelojGym</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      max-width: 820px;
+      margin: 40px auto;
+      padding: 0 20px;
+      color: #1f2937;
+    }
+    h1, h2 { color: #111827; }
+    hr { margin: 36px 0; border: 0; border-top: 1px solid #e5e7eb; }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <h1>Política de Privacidad / Privacy Policy - RelojGym</h1>
+  <p><strong>Última actualización / Last updated:</strong> 26 de noviembre de 2026</p>
+
+  <h2>[ESPAÑOL]</h2>
+  <p>Esta Política de Privacidad describe cómo RelojGym ("la aplicación") gestiona y protege la información cuando utilizas nuestra aplicación móvil.</p>
+
+  <h3>1. Información que recopilamos y tratamos</h3>
+  <p>RelojGym es una aplicación de cronometraje deportivo diseñada para funcionar principalmente de forma local en tu dispositivo.</p>
+  <ul>
+    <li><strong>Datos personales:</strong> No recopilamos directamente información personal identificable (como tu nombre, dirección postal, número de teléfono o ubicación precisa).</li>
+    <li><strong>Publicidad:</strong> Utilizamos Google AdMob para mostrar anuncios. Google AdMob puede recopilar o tratar identificadores de publicidad del dispositivo, dirección IP aproximada y datos de diagnóstico o interacción con anuncios para mostrar anuncios personalizados o no personalizados según tu consentimiento (en cumplimiento con el RGPD y el marco de consentimiento UMP).</li>
+  </ul>
+
+  <h3>2. Permisos del dispositivo</h3>
+  <p>La aplicación utiliza únicamente los permisos necesarios para sus funciones:</p>
+  <ul>
+    <li><strong>Notificaciones (POST_NOTIFICATIONS):</strong> Para mostrar el cronómetro en curso mediante notificación persistente y permitir controles rápidos (como pausar/reanudar o reiniciar), incluyendo en la pantalla de bloqueo cuando esté permitido por el sistema y la configuración del dispositivo.</li>
+    <li><strong>Superposición (SYSTEM_ALERT_WINDOW):</strong> Para mostrar el widget flotante del cronómetro sobre otras aplicaciones cuando sales de la app o el dispositivo está desbloqueado.</li>
+  </ul>
+
+  <h3>3. Almacenamiento y seguridad de los datos</h3>
+  <p>Tus registros de tiempo y entrenamientos se guardan localmente en tu dispositivo. Nosotros no alojamos tus datos de entrenamiento en servidores propios. Los datos tratados por servicios de terceros como Google AdMob se rigen por las políticas y medidas de seguridad de dichos proveedores.</p>
+
+  <h3>4. Cambios en esta Política de Privacidad</h3>
+  <p>Podemos actualizar esta Política de Privacidad ocasionalmente. Publicaremos cualquier cambio en esta misma página actualizando la fecha de "Última actualización".</p>
+
+  <h3>5. Contacto</h3>
+  <p>Si tienes preguntas o consultas sobre esta Política de Privacidad, escríbenos a: <strong>TU_CORREO_REAL@ejemplo.com</strong></p>
+
+  <hr />
+
+  <h2>[ENGLISH]</h2>
+  <p>This Privacy Policy describes how RelojGym ("the app") handles and protects information when you use our mobile application.</p>
+
+  <h3>1. Information We Collect and Process</h3>
+  <p>RelojGym is a sports stopwatch app designed to run primarily locally on your device.</p>
+  <ul>
+    <li><strong>Personal Data:</strong> We do not directly collect personally identifiable information (such as your name, physical address, phone number, or precise location).</li>
+    <li><strong>Advertising:</strong> We use Google AdMob to display ads. Google AdMob may collect or process device advertising identifiers, approximate IP address, and ad interaction or diagnostics data to serve personalized or non-personalized ads based on your consent (in accordance with GDPR and UMP consent requirements).</li>
+  </ul>
+
+  <h3>2. Device Permissions</h3>
+  <p>The app uses only the permissions needed for its core features:</p>
+  <ul>
+    <li><strong>Notifications (POST_NOTIFICATIONS):</strong> To display the ongoing stopwatch via a persistent notification and provide quick controls (such as pause/resume or reset), including on the lock screen when allowed by the system and device settings.</li>
+    <li><strong>Display over other apps (SYSTEM_ALERT_WINDOW):</strong> To display the floating stopwatch widget over other apps when you leave the app or the device is unlocked.</li>
+  </ul>
+
+  <h3>3. Data Storage and Security</h3>
+  <p>Your timers and workout records are stored locally on your device. We do not store your workout data on our own servers. Data processed by third-party services such as Google AdMob is governed by those providers' privacy policies and security practices.</p>
+
+  <h3>4. Changes to This Privacy Policy</h3>
+  <p>We may update this Privacy Policy from time to time. Any updates will be posted on this page with a revised "Last updated" date.</p>
+
+  <h3>5. Contact Us</h3>
+  <p>If you have any questions about this Privacy Policy, please contact us at: <strong>TU_CORREO_REAL@ejemplo.com</strong></p>
+</body>
+</html>
